@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Classificação por Nota/Classificação por Nota.csproj" />
+  <Project Path="CondicionalNulo/CondicionalNulo.csproj" />
+  <Project Path="CorpoExpressao/CorpoExpressao.csproj" />
+  <Project Path="DeclarandoRecords/DeclarandoRecords.csproj" />
+  <Project Path="OpçãoSwitch/OpçãoSwitch.csproj" />
+  <Project Path="TokenField/TokenField.csproj" />
+</Solution>
